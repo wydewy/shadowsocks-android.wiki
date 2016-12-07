@@ -35,4 +35,7 @@ c)
 
 # 在CentOS 7中安装与配置sbt
 
-  
+##下载sbt通用平台压缩包：sbt-0.13.13.tgz
+
+  http://www.scala-sbt.org/download.html
+
