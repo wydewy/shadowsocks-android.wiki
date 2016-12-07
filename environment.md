@@ -7,9 +7,7 @@
 
 ##Jdk的安装
 
-  su root
-
-  mkdir app
+  cd /usr/local/
 
   cp jdk_XXXX.tar.gz .
 
@@ -29,9 +27,12 @@ a)         使用vim命令打开系统的环境变量配置文件：
 
 b)         在profile文件最后加入：
 
-    export JAVA_HOME=/root/app/jdk1.8
+    export JAVA_HOME=/usr/local/jdk1.8
     export PATH=$PATH:$JAVA_HOME/bin
 c)
 
     source /etc/profile
+
+# 在CentOS 7中安装与配置sbt
+
   
